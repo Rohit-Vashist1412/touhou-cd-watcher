@@ -4,7 +4,8 @@ version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
     "beautifulsoup4>=4.15.0",
-    "httpx>=0.29.0",
+    "httpx>=0.28.1,<0.29",
+    "mercapi>=0.5.0",
     "pydantic>=2.14.4",
     "pyyaml>=6.0.5",
 ]
