@@ -6,3 +6,7 @@ __pycache__/
 watchlist.yml
 data/state.json
 data/listings.json
+tests/
+
+
+
